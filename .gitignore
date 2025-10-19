@@ -1,0 +1,7 @@
+.objs/
+
+*.swp
+*.d
+*.o
+
+fixed
